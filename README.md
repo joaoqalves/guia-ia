@@ -2,6 +2,12 @@
 
 Material listo para copiar de **[Enséñale a la IA a trabajar contigo](https://guiaia.joaoqalves.net/?utm_source=github&utm_medium=repo&utm_campaign=repo)**, una guía gratuita en español para pasar de hacerle preguntas sueltas a la IA a construir tu propio sistema de trabajo con ella. Sin programar, con ChatGPT, Claude, Gemini o Copilot.
 
+Si te ha resultado útil, puedes invitarme a un café!
+
+<a href="https://www.buymeacoffee.com/joaoqalves" target="_blank" title="buymeacoffee">
+  <img src="https://iili.io/JoQcIJS.md.png"  alt="buymeacoffee-black-badge" style="width: 104px;">
+</a>
+
 La guía son 20 días de unos 15 minutos, en cuatro semanas:
 
 - **Semana 1, contexto:** aprender a proporcionar contexto. Al acabar tendrás: perfil profesional y criterios.
@@ -30,7 +36,7 @@ Cópialos, cambia lo que va entre corchetes y pégalos en tu IA.
 
 ## Skills
 
-Una skill es una receta que la IA puede seguir cada vez. Cada carpeta tiene un `SKILL.md`: en Claude puedes cargarla como skill; en ChatGPT, Gemini o Copilot, pega su contenido en las instrucciones de un proyecto, GPT, Gem o agente.
+Una skill es una receta que la IA puede seguir cada vez. Cada carpeta tiene un `SKILL.md`: en Claude puedes cargarla como skill. En ChatGPT, Gemini o Copilot, pega su contenido en las instrucciones de un proyecto, GPT, Gem o agente.
 
 | Skill | Para qué | Explicada en |
 | --- | --- | --- |
@@ -70,4 +76,4 @@ Los prompts `equipo-*` acompañan el plan de cuatro semanas para hacer la guía 
 
 Creado por **João Alves** ([me@joaoqalves.net](mailto:me@joaoqalves.net)). Puedes usar, adaptar y compartir este material, también en tu empresa, citando la fuente con un enlace a [guiaia.joaoqalves.net](https://guiaia.joaoqalves.net/?utm_source=github&utm_medium=repo&utm_campaign=repo). Licencia [CC BY 4.0](LICENSE).
 
-Este repo se genera a partir de la guía; si algo no cuadra, abre un issue o escríbeme.
+Este repo se genera a partir de la guía. Si algo no cuadra, abre un issue o escríbeme.
