@@ -1,8 +1,10 @@
 # GuIA: prompts, skills y plantillas para trabajar con IA
 
+**Español** · [Català](ca/README.md) · [Português (Portugal)](pt-pt/README.md) · [Português (Brasil)](pt-br/README.md)
+
 Material listo para copiar de **[Enséñale a la IA a trabajar contigo](https://guiaia.joaoqalves.net/?utm_source=github&utm_medium=repo&utm_campaign=repo)**, una guía gratuita en español para pasar de hacerle preguntas sueltas a la IA a construir tu propio sistema de trabajo con ella. Sin programar, con ChatGPT, Claude, Gemini o Copilot.
 
-Si te ha resultado útil, puedes invitarme a un café!
+Si te ha resultado útil, ¡puedes invitarme a un café!
 
 <a href="https://www.buymeacoffee.com/joaoqalves" target="_blank" title="buymeacoffee">
   <img src="https://iili.io/JoQcIJS.md.png"  alt="buymeacoffee-black-badge" style="width: 104px;">
