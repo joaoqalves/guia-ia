@@ -50,12 +50,13 @@ Uma skill é uma receita que a IA pode seguir sempre. Cada pasta tem um `SKILL.m
 | [Preparação de visita a cliente](skills/preparacao-de-visita-a-cliente/SKILL.md) | Vendas: preparação de visita a cliente | [Dia 10: Modelo universal e biblioteca de skills](https://guiaia.joaoqalves.net/pt-br/dia-10/?utm_source=github&utm_medium=repo&utm_campaign=repo) |
 | [Revisão de notas fiscais de fornecedores](skills/revisao-de-notas-fiscais-de-fornecedores/SKILL.md) | Administração: revisão de notas fiscais | [Dia 10: Modelo universal e biblioteca de skills](https://guiaia.joaoqalves.net/pt-br/dia-10/?utm_source=github&utm_medium=repo&utm_campaign=repo) |
 | [Relatório de status de projeto](skills/relatorio-de-status-de-projeto/SKILL.md) | Projetos: relatório de status | [Dia 10: Modelo universal e biblioteca de skills](https://guiaia.joaoqalves.net/pt-br/dia-10/?utm_source=github&utm_medium=repo&utm_campaign=repo) |
+| [Preparação de uma prova com meus critérios](skills/preparacao-de-uma-prova-com-meus-criterios/SKILL.md) | Educação: preparar uma prova | [Dia 10: Modelo universal e biblioteca de skills](https://guiaia.joaoqalves.net/pt-br/dia-10/?utm_source=github&utm_medium=repo&utm_campaign=repo) |
 
 Para criar as suas: o [modelo universal de skill](modelos/modelo-de-skill.md) e o prompt para [a IA entrevistar você e redigir a skill](prompts/criar-uma-skill.md).
 
 ## Exemplos por profissão
 
-Pedidos com contexto, perfil e critérios, fichas de projeto e decisões, para sete tipos de trabalho:
+Pedidos com contexto, perfil e critérios, fichas de projeto e decisões, para oito tipos de trabalho:
 
 - [Engenharia e operações](exemplos/engenharia-e-operacoes.md): obra, fábrica, produção, manutenção
 - [Marketing e comunicação](exemplos/marketing-e-comunicacao.md): campanhas, conteúdos, marca
@@ -63,6 +64,7 @@ Pedidos com contexto, perfil e critérios, fichas de projeto e decisões, para s
 - [Diretoria e gestão de equipes](exemplos/diretoria-e-gestao-de-equipes.md): gestores e líderes intermediários
 - [Administração e finanças](exemplos/administracao-e-financas.md): contabilidade, controladoria, compras
 - [Projetos e consultoria](exemplos/projetos-e-consultoria.md): escritório de projetos, consultoria, produto
+- [Educação e formação](exemplos/educacao-e-formacao.md): docência, formação, orientação
 - [Outro trabalho](exemplos/outro-trabalho.md)
 
 ## Modelos

@@ -50,12 +50,13 @@ Una skill es una receta que la IA puede seguir cada vez. Cada carpeta tiene un `
 | [Preparación de visita a cliente](skills/preparacion-de-visita-a-cliente/SKILL.md) | Ventas: preparación de visita a cliente | [Día 10: Plantilla universal y biblioteca de skills](https://guiaia.joaoqalves.net/dia-10/?utm_source=github&utm_medium=repo&utm_campaign=repo) |
 | [Revisión de facturas de proveedores](skills/revision-de-facturas-de-proveedores/SKILL.md) | Administración: revisión de facturas | [Día 10: Plantilla universal y biblioteca de skills](https://guiaia.joaoqalves.net/dia-10/?utm_source=github&utm_medium=repo&utm_campaign=repo) |
 | [Informe de estado de proyecto](skills/informe-de-estado-de-proyecto/SKILL.md) | Proyectos: informe de estado | [Día 10: Plantilla universal y biblioteca de skills](https://guiaia.joaoqalves.net/dia-10/?utm_source=github&utm_medium=repo&utm_campaign=repo) |
+| [Preparación de una prueba con mis criterios](skills/preparacion-de-una-prueba-con-mis-criterios/SKILL.md) | Educación: preparar una prueba | [Día 10: Plantilla universal y biblioteca de skills](https://guiaia.joaoqalves.net/dia-10/?utm_source=github&utm_medium=repo&utm_campaign=repo) |
 
 Para crear las tuyas: [plantilla universal de skill](plantillas/plantilla-de-skill.md) y el prompt para que [la IA te entreviste y la redacte](prompts/crear-una-skill.md).
 
 ## Ejemplos por oficio
 
-Encargos con contexto, perfil y criterios, fichas de proyecto y decisiones, para siete tipos de trabajo:
+Encargos con contexto, perfil y criterios, fichas de proyecto y decisiones, para ocho tipos de trabajo:
 
 - [Ingeniería y operaciones](ejemplos/ingenieria-y-operaciones.md): obra, planta, producción, mantenimiento
 - [Marketing y comunicación](ejemplos/marketing-y-comunicacion.md): campañas, contenidos, marca
@@ -63,6 +64,7 @@ Encargos con contexto, perfil y criterios, fichas de proyecto y decisiones, para
 - [Dirección y gestión de equipos](ejemplos/direccion-y-gestion-de-equipos.md): responsables y mandos intermedios
 - [Administración y finanzas](ejemplos/administracion-y-finanzas.md): contabilidad, control, compras
 - [Proyectos y consultoría](ejemplos/proyectos-y-consultoria.md): oficina de proyectos, consultoría, producto
+- [Educación y formación](ejemplos/educacion-y-formacion.md): docencia, formación, orientación
 - [Otro trabajo](ejemplos/otro-trabajo.md)
 
 ## Plantillas

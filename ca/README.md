@@ -50,12 +50,13 @@ Una skill és una recepta que la IA pot seguir cada vegada. Cada carpeta té un 
 | [Preparació de visita a client](skills/preparacio-de-visita-a-client/SKILL.md) | Vendes: preparació de visita a client | [Dia 10: Plantilla universal i biblioteca de skills](https://guiaia.joaoqalves.net/ca/dia-10/?utm_source=github&utm_medium=repo&utm_campaign=repo) |
 | [Revisió de factures de proveïdors](skills/revisio-de-factures-de-proveidors/SKILL.md) | Administració: revisió de factures | [Dia 10: Plantilla universal i biblioteca de skills](https://guiaia.joaoqalves.net/ca/dia-10/?utm_source=github&utm_medium=repo&utm_campaign=repo) |
 | [Informe d’estat de projecte](skills/informe-d-estat-de-projecte/SKILL.md) | Projectes: informe d’estat | [Dia 10: Plantilla universal i biblioteca de skills](https://guiaia.joaoqalves.net/ca/dia-10/?utm_source=github&utm_medium=repo&utm_campaign=repo) |
+| [Preparació d’una prova amb els meus criteris](skills/preparacio-d-una-prova-amb-els-meus-criteris/SKILL.md) | Educació: preparar una prova | [Dia 10: Plantilla universal i biblioteca de skills](https://guiaia.joaoqalves.net/ca/dia-10/?utm_source=github&utm_medium=repo&utm_campaign=repo) |
 
 Per crear les teves: la [plantilla universal de skill](plantilles/plantilla-de-skill.md) i el prompt perquè [la IA t’entrevisti i la redacti](prompts/crear-una-skill.md).
 
 ## Exemples per ofici
 
-Encàrrecs amb context, perfil i criteris, fitxes de projecte i decisions, per a set tipus de feina:
+Encàrrecs amb context, perfil i criteris, fitxes de projecte i decisions, per a vuit tipus de feina:
 
 - [Enginyeria i operacions](exemples/enginyeria-i-operacions.md): obra, planta, producció, manteniment
 - [Màrqueting i comunicació](exemples/marqueting-i-comunicacio.md): campanyes, continguts, marca
@@ -63,6 +64,7 @@ Encàrrecs amb context, perfil i criteris, fitxes de projecte i decisions, per a
 - [Direcció i gestió d’equips](exemples/direccio-i-gestio-d-equips.md): responsables i comandaments intermedis
 - [Administració i finances](exemples/administracio-i-finances.md): comptabilitat, control, compres
 - [Projectes i consultoria](exemples/projectes-i-consultoria.md): oficina de projectes, consultoria, producte
+- [Educació i formació](exemples/educacio-i-formacio.md): docència, formació, orientació
 - [Una altra feina](exemples/una-altra-feina.md)
 
 ## Plantilles
